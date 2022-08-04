@@ -1,3 +1,5 @@
+## List of all variables
+
 Here you can find the list of all variables that can be used for the channels. The type of the variable is always indicated. 
 
 | Channel  | Environment Variable      | Type    | Is required |
