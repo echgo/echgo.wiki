@@ -91,7 +91,7 @@ Here you only have to enter your smtp access data and an email address to which 
 | SMTP     | SMTP_HOST                 | smtp.echgo.org         | string  | true        |
 | SMTP     | SMTP_PORT                 | 465                    | integer | true        |
 | SMTP     | SMTP_USERNAME             | mail@echgo.org         | string  | true        |
-| SMTP     | SMTP_PASSWORD             | password               | string  | true        |
+| SMTP     | SMTP_PASSWORD             | Test123                | string  | true        |
 | SMTP     | SMTP_EMAIL_RECIPIENT      | mail@gowizzard.de      | string  | true        |
 
 ### Webhook
