@@ -1,13 +1,15 @@
 ## Channel variables
 
-Here you can find the list of all variables that can be used for the channels. The type of the variable is always indicated. 
+Here you can find the list of all variables that can be used for the channels. The type of the variable is always indicated. We try to provide a small explanation for each point here and possibly refer to the documentation.
 
 ### Gotify
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| Gotify   | GOTIFY_DOMAIN             | string  | true        |
-| Gotify   | GOTIFY_KEY                | string  | true        |
+Both the base url and the key must be specified here. More information can be found [here](https://gotify.net/api-docs#/message/createMessage) in the official documentation.
+
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| Gotify   | GOTIFY_BASE_URL           | https://gotify.docker  | string  | true        |
+| Gotify   | GOTIFY_KEY                | fesg827sfv21           | string  | true        |
 
 ### Pushover
 
