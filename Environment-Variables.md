@@ -9,14 +9,16 @@ Both the base url and the key must be specified here. More information can be fo
 | Channel  | Environment Variable      | Example                | Type    | Is required |
 |----------|---------------------------|------------------------|---------|-------------|
 | Gotify   | GOTIFY_BASE_URL           | https://gotify.docker  | string  | true        |
-| Gotify   | GOTIFY_KEY                | fesg827sfv21           | string  | true        |
+| Gotify   | GOTIFY_KEY                | key                    | string  | true        |
 
 ### Pushover
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| Pushover | PUSHOVER_TOKEN            | string  | true        |
-| Pushover | PUSHOVER_USER             | string  | true        |
+You can find the two keys in your pushover account. You can find more information about where to find them [here](https://pushover.net/api).
+
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| Pushover | PUSHOVER_TOKEN            | key                    | string  | true        |
+| Pushover | PUSHOVER_USER             | key                    | string  | true        |
 
 ### Matrix
 
@@ -82,18 +84,22 @@ Both the base url and the key must be specified here. More information can be fo
 
 ### SMTP
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| SMTP     | SMTP_HOST                 | string  | true        |
-| SMTP     | SMTP_PORT                 | integer | true        |
-| SMTP     | SMTP_USERNAME             | string  | true        |
-| SMTP     | SMTP_PASSWORD             | string  | true        |
-| SMTP     | SMTP_EMAIL_RECIPIENT      | string  | true        |
+Here you only have to enter your smtp access data and an email address to which you want to send the email.
+
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| SMTP     | SMTP_HOST                 | smtp.echgo.org         | string  | true        |
+| SMTP     | SMTP_PORT                 | 465                    | integer | true        |
+| SMTP     | SMTP_USERNAME             | mail@echgo.org         | string  | true        |
+| SMTP     | SMTP_PASSWORD             | password               | string  | true        |
+| SMTP     | SMTP_EMAIL_RECIPIENT      | mail@gowizzard.de      | string  | true        |
 
 ### Webhook
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| Webhook  | WEBHOOK_DOMAIN            | string  | true        |
+With the webhook you only have to enter the url where you want to send the post request.
+
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| Webhook  | WEBHOOK_DOMAIN            | https://webhook.org    | string  | true        |
 
 The required only refers to when you want to use this channel, otherwise the values do not need to be filled in.
