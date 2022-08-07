@@ -1,6 +1,6 @@
 # Configuration file
 
-Here you can find the complete configuration file. You do not have to use this completely.
+Here you can find the complete configuration file. You do not have to use this completely. This example is fed with sample data, so that you can see which information is used.
 
 ```json
 "channels": {
