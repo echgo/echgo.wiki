@@ -22,7 +22,7 @@ Both the base url and the key must be specified here. More information can be fo
 
 | Channel  | Environment Variable      | Type    | Is required |
 |----------|---------------------------|---------|-------------|
-| Matrix   | MATRIX_DOMAIN             | string  | true        |
+| Matrix   | MATRIX_BASE_URL           | string  | true        |
 | Matrix   | MATRIX_ROOM_ID            | string  | true        |
 | Matrix   | MATRIX_ACCESS_TOKEN       | string  | true        |
 
