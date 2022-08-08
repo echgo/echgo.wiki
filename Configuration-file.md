@@ -1,4 +1,4 @@
-# Configuration file
+# Demo data
 
 Here you can find the complete configuration file. You do not have to use this completely. 
 
