@@ -60,6 +60,10 @@ In order to send a message in Slack, you need a webhook url. You can find out ho
 
 ### Trello
 
+[Here](https://developer.atlassian.com/cloud/trello/guides/rest-api/api-introduction/) you can find instructions on how to get trello keys and tokens. 
+
+If you want to find the id list, you can do this with a request to the following url: `/1/members/me/boards`.
+
 | Channel  | Environment Variable      | Type    | Is required |
 |----------|---------------------------|---------|-------------|
 | Trello   | TRELLO_KEY                | string  | true        |
