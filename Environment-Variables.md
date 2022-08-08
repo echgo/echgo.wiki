@@ -9,7 +9,7 @@ Both the base url and the key must be specified here. More information can be fo
 | Channel  | Environment Variable      | Example                | Type    | Is required |
 |----------|---------------------------|------------------------|---------|-------------|
 | Gotify   | GOTIFY_BASE_URL           | https://gotify.docker  | string  | true        |
-| Gotify   | GOTIFY_KEY                | key                    | string  | true        |
+| Gotify   | GOTIFY_KEY                | aefvtestw              | string  | true        |
 
 ### Pushover
 
@@ -17,18 +17,24 @@ You can find the two keys in your pushover account. You can find more informatio
 
 | Channel  | Environment Variable      | Example                | Type    | Is required |
 |----------|---------------------------|------------------------|---------|-------------|
-| Pushover | PUSHOVER_TOKEN            | key                    | string  | true        |
-| Pushover | PUSHOVER_USER             | key                    | string  | true        |
+| Pushover | PUSHOVER_TOKEN            | fsafuehdfsaio4afds2    | string  | true        |
+| Pushover | PUSHOVER_USER             | iow781dfewsa7eflerf7w  | string  | true        |
 
 ### Matrix
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| Matrix   | MATRIX_BASE_URL           | string  | true        |
-| Matrix   | MATRIX_ROOM_ID            | string  | true        |
-| Matrix   | MATRIX_ACCESS_TOKEN       | string  | true        |
+In order to connect your Matrix server correctly, some data is required. You can find the corresponding documentation [here](https://matrix.org/docs/guides/client-server-api#sending-messages).
+
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| Matrix   | MATRIX_BASE_URL           | https://mtrx.org:8008  | string  | true        |
+| Matrix   | MATRIX_ROOM_ID            | !tROmvinGWe:mtrx:8008  | string  | true        |
+| Matrix   | MATRIX_ACCESS_TOKEN       | syt_cm9feweib3Q_bN21   | string  | true        |
 
 ### Telegram
+
+For telegram you need the token of the bot and the chat id. Please add the token in front of your received token "bot". You can find the documentation [here](https://core.telegram.org/bots/api).
+
+To find the correct chat id, you can call this address with your telegram api token. Here you can find all updates for your bot: `https://api.telegram.org/bot<telegramApiToken>/getUpdates`.
 
 | Channel  | Environment Variable      | Type    | Is required |
 |----------|---------------------------|---------|-------------|
