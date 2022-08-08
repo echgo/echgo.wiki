@@ -8,7 +8,7 @@ Both the base url and the key must be specified here. More information can be fo
 
 | Channel  | Environment Variable      | Example                | Type    | Is required |
 |----------|---------------------------|------------------------|---------|-------------|
-| Gotify   | GOTIFY_BASE_URL           | https://gotify.docker  | string  | true        |
+| Gotify   | GOTIFY_BASE_URL           | https://gotify.ech...  | string  | true        |
 | Gotify   | GOTIFY_KEY                | aefvtestw              | string  | true        |
 
 ### Pushover
@@ -17,8 +17,8 @@ You can find the two keys in your pushover account. You can find more informatio
 
 | Channel  | Environment Variable      | Example                | Type    | Is required |
 |----------|---------------------------|------------------------|---------|-------------|
-| Pushover | PUSHOVER_TOKEN            | fsafuehdfsaio4afds2    | string  | true        |
-| Pushover | PUSHOVER_USER             | iow781dfewsa7eflerf7w  | string  | true        |
+| Pushover | PUSHOVER_TOKEN            | fsafuehdfsaio4a2s2...  | string  | true        |
+| Pushover | PUSHOVER_USER             | iow781dfewsa7efler...  | string  | true        |
 
 ### Matrix
 
@@ -26,9 +26,9 @@ In order to connect your Matrix server correctly, some data is required. You can
 
 | Channel  | Environment Variable      | Example                | Type    | Is required |
 |----------|---------------------------|------------------------|---------|-------------|
-| Matrix   | MATRIX_BASE_URL           | https://mtrx.org:8008  | string  | true        |
-| Matrix   | MATRIX_ROOM_ID            | !tROmvinGWe:mtrx:8008  | string  | true        |
-| Matrix   | MATRIX_ACCESS_TOKEN       | syt_cm9feweib3Q_bN21   | string  | true        |
+| Matrix   | MATRIX_BASE_URL           | https://matrix.org...  | string  | true        |
+| Matrix   | MATRIX_ROOM_ID            | !tROmvinGWdwffIDew...  | string  | true        |
+| Matrix   | MATRIX_ACCESS_TOKEN       | syt_cm9fewb3Q_b21...   | string  | true        |
 
 ### Telegram
 
@@ -64,37 +64,43 @@ In order to send a message in Slack, you need a webhook url. You can find out ho
 
 If you want to find the id list, you can do this with a request to the following url: `/1/members/me/boards`.
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| Trello   | TRELLO_KEY                | string  | true        |
-| Trello   | TRELLO_TOKEN              | string  | true        |
-| Trello   | TRELLO_ID_LIST            | string  | true        |
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| Trello   | TRELLO_KEY                | b4d21261bc8cf6c409f... | string  | true        |
+| Trello   | TRELLO_TOKEN              | b2382okl3efd7d43080... | string  | true        |
+| Trello   | TRELLO_ID_LIST            | 87467w8afd2b8db569d... | string  | true        |
 
 ### Zendesk
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| Zendesk  | ZENDESK_BASE_URL          | string  | true        |
-| Zendesk  | ZENDESK_USERNAME          | string  | true        |
-| Zendesk  | ZENDESK_API_TOKEN         | string  | true        |
+[Here](https://developer.zendesk.com/documentation/ticketing/getting-started/zendesk-api-quick-start/) you can find the quick start documentation of zendesk.
+
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| Zendesk  | ZENDESK_BASE_URL          | https://echgo.zende... | string  | true        |
+| Zendesk  | ZENDESK_USERNAME          | b4d21261bc8cf6c409f... | string  | true        |
+| Zendesk  | ZENDESK_API_TOKEN         | a23dfvsebc8cf6c409f... | string  | true        |
 
 ### osTicket
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| osTicket | OS_TICKET_BASE_URL        | string  | true        |
-| osTicket | OS_TICKET_API_TOKEN       | string  | true        |
-| osTicket | OS_TICKET_USERNAME        | string  | true        |
-| osTicket | OS_TICKET_EMAIL_RECIPIENT | string  | true        |
+[Here](https://docs.osticket.com/en/latest/Developer%20Documentation/API%20Docs.html) you can find the documentation.
+
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| osTicket | OS_TICKET_BASE_URL        | https://osticket.ec... | string  | true        |
+| osTicket | OS_TICKET_API_TOKEN       | aerds78FeRtsDfu2ldf... | string  | true        |
+| osTicket | OS_TICKET_USERNAME        | echGo                  | string  | true        |
+| osTicket | OS_TICKET_EMAIL_RECIPIENT | mail@echgo.org         | string  | true        |
 
 ### Twillo
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| Twillo   | TWILLO_ACCOUNT_SID        | string  | true        |
-| Twillo   | TWILLO_AUTH_TOKEN         | string  | true        |
-| Twillo   | TWILLO_PHONE_NUMBER       | string  | true        |
-| Twillo   | TWILLO_MY_PHONE_NUMBER    | string  | true        |
+[Here](https://www.twilio.com/docs/usage/api) you can find the documentation, the information like account sid, auth token and phone number can be found in your account.
+
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| Twillo   | TWILLO_ACCOUNT_SID        | AC5f2uf324e060e6de4... | string  | true        |
+| Twillo   | TWILLO_AUTH_TOKEN         | 3eb4c17237b85e36ca9... | string  | true        |
+| Twillo   | TWILLO_PHONE_NUMBER       | +15017122661           | string  | true        |
+| Twillo   | TWILLO_MY_PHONE_NUMBER    | +15558675310           | string  | true        |
 
 ### SMTP
 
@@ -114,6 +120,6 @@ With the webhook you only have to enter the url where you want to send the post 
 
 | Channel  | Environment Variable      | Example                | Type    | Is required |
 |----------|---------------------------|------------------------|---------|-------------|
-| Webhook  | WEBHOOK_DOMAIN            | https://webhook.org    | string  | true        |
+| Webhook  | WEBHOOK_DOMAIN            | https://echgo.org/w... | string  | true        |
 
 The required only refers to when you want to use this channel, otherwise the values do not need to be filled in.
