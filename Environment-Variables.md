@@ -36,12 +36,14 @@ For telegram you need the token of the bot and the chat id. Please add the token
 
 To find the correct chat id, you can call this address with your telegram api token. Here you can find all updates for your bot: `https://api.telegram.org/bot<telegramApiToken>/getUpdates`.
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| Telegram | TELEGRAM_API_TOKEN        | string  | true        |
-| Telegram | TELEGRAM_CHAT_ID          | string  | true        |
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| Telegram | TELEGRAM_API_TOKEN        | bot510484:AAHzdOLo...  | string  | true        |
+| Telegram | TELEGRAM_CHAT_ID          | -807198751             | string  | true        |
 
 ### Discord
+
+Here you only have to enter the discord webhook url. How to get it, you can find [here](https://support.discord.com/hc/en-us/articles/228383668-Einleitung-in-Webhooks). You can also customize the bot name. If you don't want this, "echGo" will be set automatically.
 
 | Channel  | Environment Variable      | Type    | Is required |
 |----------|---------------------------|---------|-------------|
