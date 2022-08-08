@@ -45,16 +45,18 @@ To find the correct chat id, you can call this address with your telegram api to
 
 Here you only have to enter the discord webhook url. How to get it, you can find [here](https://support.discord.com/hc/en-us/articles/228383668-Einleitung-in-Webhooks). You can also customize the bot name. If you don't want this, "echGo" will be set automatically.
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| Discord  | DISCORD_WEBHOOK_URL       | string  | true        |
-| Discord  | DISCORD_BOT_NAME          | string  | false       |
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| Discord  | DISCORD_WEBHOOK_URL       | https://discord.com... | string  | true        |
+| Discord  | DISCORD_BOT_NAME          | echGo                  | string  | false       |
 
 ### Slack
 
-| Channel  | Environment Variable      | Type    | Is required |
-|----------|---------------------------|---------|-------------|
-| Slack    | SLACK_WEBHOOK_URL         | string  | true        |
+In order to send a message in Slack, you need a webhook url. You can find out how to get it [here](https://api.slack.com/messaging/webhooks).
+
+| Channel  | Environment Variable      | Example                | Type    | Is required |
+|----------|---------------------------|------------------------|---------|-------------|
+| Slack    | SLACK_WEBHOOK_URL         | https://hooks.slack... | string  | true        |
 
 ### Trello
 
